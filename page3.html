@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habits Tracker</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style3.css" />
+  </head>
+  <body>
+    <header
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">✧ My Diary ✧</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page2.html">Planner</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page3.html">Habits</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page5.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page4.html">Profile</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <div class="tracker-container fade-in">
+      <div class="card p-4 shadow-sm habit-card">
+        <h4 class="text-center mb-3 fw-bold">Habits Tracker</h4>
+        <p class="text-muted text-center mb-4">
+          Track your daily habits and grow step by step
+        </p>
+
+        <div class="input-group mb-4">
+          <input
+            type="text"
+            id="habitInput"
+            class="form-control"
+            placeholder="Add a new habit..."
+          />
+          <button id="addHabit" class="btn btn-dark">+</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="table align-middle text-center">
+            <thead>
+              <tr>
+                <th>Habit</th>
+                <th>Oct 31</th>
+                <th>Nov 1</th>
+                <th>Nov 2</th>
+                <th>Nov 3</th>
+                <th>Nov 4</th>
+                <th>Nov 5</th>
+                <th>Nov 6</th>
+                <th colspan="2"></th>
+              </tr>
+            </thead>
+            <tbody id="habitTableBody">
+              <tr>
+                <td>Exercise</td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" checked /></td>
+                <td><input type="checkbox" checked /></td>
+                <td><input type="checkbox" checked /></td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" /></td>
+                <td>
+                  <button class="btn btn-sm btn-link text-secondary edit-btn">
+                    ✎
+                  </button>
+                </td>
+                <td>
+                  <button class="btn btn-sm btn-link text-danger delete-btn">
+                    X
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Read 30 minutes</td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" checked /></td>
+                <td><input type="checkbox" checked /></td>
+                <td><input type="checkbox" /></td>
+                <td><input type="checkbox" /></td>
+                <td>
+                  <button class="btn btn-sm btn-link text-secondary edit-btn">
+                    ✎
+                  </button>
+                </td>
+                <td>
+                  <button class="btn btn-sm btn-link text-danger delete-btn">
+                    X
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-center py-4 bg-light mt-5">
+      <small>© 2025 My Diary | Made by Togzhan</small>
+    </footer>
+    <script src="page3.js"></script>
+  </body>
+</html>

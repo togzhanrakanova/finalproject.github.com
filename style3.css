@@ -1,0 +1,149 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff7f9;
+  color: #5a4a4a;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #fff;
+  border-bottom: 2px solid #f2dcdc;
+}
+
+.navbar-brand {
+  color: #d47c91 !important;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #7d6666 !important;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #d47c91 !important;
+}
+
+.tracker-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: rgb(255, 243, 244);
+  min-height: 80vh;
+}
+h4 {
+  color: #c0637d;
+}
+.habit-card {
+  background-color: #fff;
+  border-radius: 25px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(212, 124, 145, 0.15);
+  width: 700px;
+  transition: all 0.3s ease;
+}
+
+.habit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(212, 124, 145, 0.25);
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  min-width: 650px;
+  border-collapse: collapse;
+}
+
+.table th {
+  color: #d47c91;
+  font-weight: 600;
+  background-color: #fff9fb;
+}
+
+.table td,
+.table th {
+  padding: 10px;
+  vertical-align: middle;
+  border: none;
+}
+
+.table tr {
+  transition: background-color 0.2s;
+}
+
+.table tr:hover {
+  background-color: #fff1f4;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #d47c91;
+}
+
+.btn-dark {
+  background-color: #c0637d;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.btn-dark:hover {
+  background-color: #a24a63;
+}
+
+.delete-btn {
+  color: #d47c91 !important;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+  color: #b3556e !important;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.edit-btn {
+  color: #b48a9c !important;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s, color 0.3s;
+}
+
+.edit-btn:hover {
+  transform: scale(1.2);
+  color: #a24a63 !important;
+}
+
+footer {
+  background-color: #fff;
+  border-top: 2px solid #f2dcdc;
+  color: #7d6666;
+}
+
+@media (max-width: 576px) {
+  .habit-card {
+    width: 100%;
+    margin: 0 10px;
+    padding: 15px;
+  }
+}

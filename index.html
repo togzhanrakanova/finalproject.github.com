@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Diary</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style1.css" />
+  </head>
+  <body>
+    <header
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">✧ My Diary ✧</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page2.html">Planner</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page3.html">Habits</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page5.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page4.html">Profile</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-5">
+      <h2 class="text-center mb-4">My Diary Notes</h2>
+
+      <div class="d-flex justify-content-center mb-4">
+        <button
+          class="btn btn-primary"
+          data-bs-toggle="modal"
+          data-bs-target="#noteModal"
+        >
+          Add New Note
+        </button>
+      </div>
+      <form
+        class="d-flex align-items-center search-form"
+        onsubmit="return false;"
+      >
+        <input
+          id="searchInput"
+          class="form-control form-control-sm me-2"
+          type="search"
+          placeholder="Search by date or text..."
+          aria-label="Search notes"
+        />
+      </form>
+      <div class="row g-4 notes-row" id="notesRow1">
+        <div
+          class="col-md-4 note-card"
+          data-date="2025-11-09"
+          data-title="Cozy Day"
+        >
+          <div class="card h-100 shadow-sm fade-in">
+            <img
+              src="reading.jpeg"
+              class="card-img-top"
+              alt="Cozy scene"
+              loading="eager"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Cozy Day</h5>
+              <p class="card-text">
+                Spent the afternoon journaling and reading
+              </p>
+              <small class="text-muted d-block mb-2 card-date"
+                >2025-11-09</small
+              >
+              <span class="badge bg-pink">calm</span>
+              <span class="badge bg-light text-dark">self-care</span>
+            </div>
+            <div
+              class="card-footer bg-transparent border-0 d-flex justify-content-end"
+            >
+              <button
+                class="btn btn-sm btn-outline-danger delete-btn"
+                title="Delete note"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-md-4 note-card"
+          data-date="2025-11-08"
+          data-title="Study Time"
+        >
+          <div class="card h-100 shadow-sm fade-in">
+            <img
+              src="Study.jpeg"
+              class="card-img-top"
+              alt="Study scene"
+              loading="eager"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Study Time</h5>
+              <p class="card-text">
+                Finished my project and started learning new topic
+              </p>
+              <small class="text-muted d-block mb-2 card-date"
+                >2025-11-08</small
+              >
+              <span class="badge bg-info">productive</span>
+            </div>
+            <div
+              class="card-footer bg-transparent border-0 d-flex justify-content-end"
+            >
+              <button
+                class="btn btn-sm btn-outline-danger delete-btn"
+                title="Delete note"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-md-4 note-card"
+          data-date="2025-10-20"
+          data-title="Walk in Park"
+        >
+          <div class="card h-100 shadow-sm fade-in">
+            <img
+              src="park.jpeg"
+              class="card-img-top"
+              alt="Park walk"
+              loading="eager"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Walk in Park</h5>
+              <p class="card-text">Lovely evening walk under the pink sky</p>
+              <small class="text-muted d-block mb-2 card-date"
+                >2025-10-20</small
+              >
+              <span class="badge bg-success">happy</span>
+            </div>
+            <div
+              class="card-footer bg-transparent border-0 d-flex justify-content-end"
+            >
+              <button
+                class="btn btn-sm btn-outline-danger delete-btn"
+                title="Delete note"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4 notes-row mt-2" id="notesRow2">
+        <div
+          class="col-md-4 note-card"
+          data-date="2025-10-15"
+          data-title="New Sketch"
+        >
+          <div class="card h-100 shadow-sm fade-in">
+            <img
+              src="sketch.jpeg"
+              class="card-img-top"
+              alt="Sketch"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h5 class="card-title">New Sketch</h5>
+              <p class="card-text">Drew something sweet and soft today</p>
+              <small class="text-muted d-block mb-2 card-date"
+                >2025-10-15</small
+              >
+              <span class="badge bg-warning text-dark">creative</span>
+            </div>
+            <div
+              class="card-footer bg-transparent border-0 d-flex justify-content-end"
+            >
+              <button
+                class="btn btn-sm btn-outline-danger delete-btn"
+                title="Delete note"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="col-md-4 note-card"
+          data-date="2025-09-02"
+          data-title="Morning Coffee"
+        >
+          <div class="card h-100 shadow-sm fade-in">
+            <img
+              src="coffee.jpeg"
+              class="card-img-top"
+              alt="Coffee"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Morning Coffee</h5>
+              <p class="card-text">Started the day right with caramel latte</p>
+              <small class="text-muted d-block mb-2 card-date"
+                >2025-09-02</small
+              >
+              <span class="badge bg-primary">grateful</span>
+            </div>
+            <div
+              class="card-footer bg-transparent border-0 d-flex justify-content-end"
+            >
+              <button
+                class="btn btn-sm btn-outline-danger delete-btn"
+                title="Delete note"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="col-md-4 note-card"
+          data-date="2025-08-28"
+          data-title="Movie Night"
+        >
+          <div class="card h-100 shadow-sm fade-in">
+            <img
+              src="movie.jpeg"
+              class="card-img-top"
+              alt="Movie night"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Movie Night</h5>
+              <p class="card-text">Watched comfort movies with soft lights</p>
+              <small class="text-muted d-block mb-2 card-date"
+                >2025-08-28</small
+              >
+              <span class="badge bg-danger">cozy</span>
+            </div>
+            <div
+              class="card-footer bg-transparent border-0 d-flex justify-content-end"
+            >
+              <button
+                class="btn btn-sm btn-outline-danger delete-btn"
+                title="Delete note"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="text-center py-4 bg-light mt-5">
+      <small>© 2025 My Diary | Made by Togzhan</small>
+    </footer>
+    <div class="modal fade" id="noteModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Add a New Note</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="noteForm">
+              <div class="mb-3">
+                <label for="noteTitle" class="form-label">Title</label>
+                <input
+                  type="text"
+                  id="noteTitle"
+                  class="form-control"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="noteDate" class="form-label">Date</label>
+                <input
+                  type="date"
+                  id="noteDate"
+                  class="form-control"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="noteText" class="form-label">Your Note</label>
+                <textarea
+                  id="noteText"
+                  class="form-control"
+                  rows="3"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="mb-3">
+                <label for="noteImage" class="form-label"
+                  >Image URL (optional)</label
+                >
+                <input
+                  type="url"
+                  id="noteImage"
+                  class="form-control"
+                  placeholder="https://..."
+                />
+                <small class="text-muted"
+                  >If empty, a default image will be used.</small
+                >
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Save Note
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="page1.js"></script>
+  </body>
+</html>

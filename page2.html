@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Planner</title>
+    <link rel="stylesheet" href="style2.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">✧ My Diary ✧</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page2.html">Planner</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page3.html">Habits</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page5.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page4.html">Profile</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <div class="planner-bg py-5 fade-in">
+      <div class="container my-5">
+        <div
+          class="card shadow planner-card p-4 mx-auto"
+          style="max-width: 700px"
+        >
+          <h4 class="fw-bold mb-2 text-center">Task Planner</h4>
+          <p class="text-muted text-center mb-4">
+            Organize your day and track your to-do list
+          </p>
+
+          <div class="input-group mb-4">
+            <input
+              type="text"
+              id="taskInput"
+              class="form-control"
+              placeholder="Write your task here..."
+            />
+            <button id="addTask" class="btn btn-dark">+</button>
+          </div>
+
+          <ul id="taskList" class="list-group"></ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-center py-4 bg-light mt-5">
+      <small>© 2025 My Diary | Made by Togzhan</small>
+    </footer>
+
+    <script src="page2.js"></script>
+  </body>
+</html>
